@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T01:13:39Z",
+  "updated_at": "2026-11-28T23:26:40Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2795,
-  "citations_recent5y": 1761,
+  "citations_total": 2799,
+  "citations_recent5y": 1765,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 740
+      "count": 744
     }
   ],
   "papers": [
@@ -218,7 +218,7 @@
     {
       "title": "Elucidating mechanism of Se-induced lattice oxygen activation and structural stability in perovskite oxide for oxygen evolution catalysis",
       "year": 2025,
-      "citations": 7,
+      "citations": 8,
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2025.238152"
     },
     {
@@ -332,7 +332,7 @@
     {
       "title": "Recent Advances in Anode-free Solid-state Batteries: A Review",
       "year": 2024,
-      "citations": 25,
+      "citations": 26,
       "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
     },
     {
@@ -536,7 +536,7 @@
     {
       "title": "Size Effect of a Piezoelectric Material as a Separator Coating Layer for Suppressing Dendritic Li Growth in Li Metal Batteries",
       "year": 2022,
-      "citations": 12,
+      "citations": 13,
       "scholar_link": "https://doi.org/10.3390/nano13010090"
     },
     {
@@ -554,7 +554,7 @@
     {
       "title": "A roadmap of battery separator development: Past and future",
       "year": 2021,
-      "citations": 111,
+      "citations": 112,
       "scholar_link": "https://doi.org/10.1016/j.coelec.2021.100858"
     },
     {
