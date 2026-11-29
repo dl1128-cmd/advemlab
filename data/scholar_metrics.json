@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T23:26:40Z",
+  "updated_at": "2026-11-29T23:46:40Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2799,
-  "citations_recent5y": 1765,
+  "citations_total": 2800,
+  "citations_recent5y": 1766,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 744
+      "count": 745
     }
   ],
   "papers": [
@@ -176,7 +176,7 @@
     {
       "title": "Inorganic Solid‐State Electrolytes for Solid‐State Sodium Batteries: Electrolyte Design and Interfacial Challenges",
       "year": 2025,
-      "citations": 40,
+      "citations": 41,
       "scholar_link": "https://doi.org/10.1002/celc.202400612"
     },
     {
