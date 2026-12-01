@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T23:46:40Z",
+  "updated_at": "2026-12-01T08:22:48Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2800,
-  "citations_recent5y": 1766,
+  "citations_total": 2803,
+  "citations_recent5y": 1769,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -77,7 +77,7 @@
     },
     {
       "year": 2024,
-      "count": 267
+      "count": 269
     },
     {
       "year": 2025,
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 745
+      "count": 746
     }
   ],
   "papers": [
@@ -118,6 +118,12 @@
       "year": 2026,
       "citations": 2,
       "scholar_link": "https://doi.org/10.1021/acsnano.5c22044"
+    },
+    {
+      "title": "Disrupting the crack-delithiation feedback loop in dry-processed high-nickel cathodes through early-stage granule engineering",
+      "year": 2026,
+      "citations": 1,
+      "scholar_link": "https://doi.org/10.1016/j.cej.2026.179740"
     },
     {
       "title": "Magnesium as a cross-domain regulator in aqueous zinc-ion batteries",
@@ -222,22 +228,28 @@
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2025.238152"
     },
     {
-      "title": "Enhancing electrochemical reversibility in lithium metal batteries through structural engineering of flexible composite current collectors",
-      "year": 2025,
-      "citations": 7,
-      "scholar_link": "https://doi.org/10.1038/s41528-025-00474-9"
-    },
-    {
       "title": "Two Steps Li Ion Storage Mechanism in Ruddlesden–Popper Li 2 La 2 Ti 3 O 10",
       "year": 2025,
       "citations": 7,
       "scholar_link": "https://doi.org/10.1002/advs.202410543"
     },
     {
+      "title": "Enhancing electrochemical reversibility in lithium metal batteries through structural engineering of flexible composite current collectors",
+      "year": 2025,
+      "citations": 7,
+      "scholar_link": "https://doi.org/10.1038/s41528-025-00474-9"
+    },
+    {
       "title": "Synergistic enhancement of microstructural homogeneity and mechanical strength in SiOx@C anodes via a graphene nanoribbon-based conductive agent",
       "year": 2025,
       "citations": 6,
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2025.237060"
+    },
+    {
+      "title": "High‐Energy‐Density Li‐Ion Batteries Employing Gradient Porosity LiFePO4 Electrode for Enhancing Li‐Ion Kinetics and Electron Transfer",
+      "year": 2025,
+      "citations": 6,
+      "scholar_link": "https://doi.org/10.1002/sstr.70016"
     },
     {
       "title": "Anode SHIELD: A Surface Hybrid Interlayer for High‐Capacity Anodes Toward Safe and Stable Lithium‐Ion Batteries",
@@ -250,12 +262,6 @@
       "year": 2025,
       "citations": 6,
       "scholar_link": "https://doi.org/10.1016/j.apsadv.2025.100819"
-    },
-    {
-      "title": "High‐Energy‐Density Li‐Ion Batteries Employing Gradient Porosity LiFePO4 Electrode for Enhancing Li‐Ion Kinetics and Electron Transfer",
-      "year": 2025,
-      "citations": 6,
-      "scholar_link": "https://doi.org/10.1002/sstr.70016"
     },
     {
       "title": "Lithium Nitride-rich Li Protection Layer via Facile Lewis Acid–Base Reaction for Li Metal Batteries",
@@ -296,7 +302,7 @@
     {
       "title": "Low‐Resistance LiFePO4Thick Film Electrode Processed with Dry Electrode Technology for High‐Energy‐Density Lithium‐Ion Batteries",
       "year": 2024,
-      "citations": 104,
+      "citations": 105,
       "scholar_link": "https://doi.org/10.1002/smsc.202300302"
     },
     {
@@ -330,16 +336,16 @@
       "scholar_link": "https://doi.org/10.1016/j.apsusc.2024.160023"
     },
     {
-      "title": "Recent Advances in Anode-free Solid-state Batteries: A Review",
-      "year": 2024,
-      "citations": 26,
-      "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
-    },
-    {
       "title": "A Novel Structured Si‐Based Composite with 2D Structured Graphite for High‐Performance Lithium‐Ion Batteries",
       "year": 2024,
       "citations": 27,
       "scholar_link": "https://doi.org/10.1002/smll.202405005"
+    },
+    {
+      "title": "Recent Advances in Anode-free Solid-state Batteries: A Review",
+      "year": 2024,
+      "citations": 26,
+      "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
     },
     {
       "title": "Regulating Li electrodeposition by constructing Cu–Sn nanotube thin layer for reliable and robust anode‐free all‐solid‐state batteries",
@@ -366,28 +372,28 @@
       "scholar_link": "https://doi.org/10.1021/acsami.3c15746"
     },
     {
+      "title": "Towards ultra-stable and dendrite-suppressed Li-metal batteries: Ion-regulating graphene-modified separators",
+      "year": 2024,
+      "citations": 14,
+      "scholar_link": "https://doi.org/10.1016/j.carbon.2024.119576"
+    },
+    {
       "title": "Stable operation of highly loaded pure Si-Fe anode under ambient pressure via carboxy silane-directed robust solid electrolyte interphase",
       "year": 2024,
       "citations": 13,
       "scholar_link": "https://doi.org/10.1016/j.jechem.2024.02.065"
     },
     {
-      "title": "Towards ultra-stable and dendrite-suppressed Li-metal batteries: Ion-regulating graphene-modified separators",
+      "title": "Directing the uniform and dense Li deposition via graphene-enhanced separators for high-stability Li metal batteries",
       "year": 2024,
-      "citations": 13,
-      "scholar_link": "https://doi.org/10.1016/j.carbon.2024.119576"
+      "citations": 11,
+      "scholar_link": "https://doi.org/10.1016/j.electacta.2024.144426"
     },
     {
       "title": "Smart Compositional Design of B‐Site Ordered Double Perovskite for Advanced Oxygen Catalysis at Ultra‐High Current Densities",
       "year": 2024,
       "citations": 11,
       "scholar_link": "https://doi.org/10.1002/smtd.202401480"
-    },
-    {
-      "title": "Directing the uniform and dense Li deposition via graphene-enhanced separators for high-stability Li metal batteries",
-      "year": 2024,
-      "citations": 11,
-      "scholar_link": "https://doi.org/10.1016/j.electacta.2024.144426"
     },
     {
       "title": "Low‐Resistance LiFePO4 Thick Film Electrode Processed with Dry Electrode Technology for High‐Energy‐Density Lithium‐Ion Batteries",
@@ -540,16 +546,16 @@
       "scholar_link": "https://doi.org/10.3390/nano13010090"
     },
     {
-      "title": "Coordinated Steering Angle and Yaw Moment Distribution to Increase Vehicle Regenerative Energy in Autonomous Driving",
-      "year": 2022,
-      "citations": 5,
-      "scholar_link": "https://doi.org/10.1109/itsc55140.2022.9921910"
-    },
-    {
       "title": "Achieving Cycling Stability in Anode of Lithium-Ion Batteries with Silicon-Embedded Titanium Oxynitride Microsphere",
       "year": 2022,
       "citations": 9,
       "scholar_link": "https://doi.org/10.3390/nano13010132"
+    },
+    {
+      "title": "Coordinated Steering Angle and Yaw Moment Distribution to Increase Vehicle Regenerative Energy in Autonomous Driving",
+      "year": 2022,
+      "citations": 5,
+      "scholar_link": "https://doi.org/10.1109/itsc55140.2022.9921910"
     },
     {
       "title": "A roadmap of battery separator development: Past and future",
@@ -582,6 +588,12 @@
       "scholar_link": "https://doi.org/10.1016/j.apsusc.2018.03.167"
     },
     {
+      "title": "WO 3 /W:BiVO 4 /BiVO 4 graded photoabsorber electrode for enhanced photoelectrocatalytic solar light driven water oxidation",
+      "year": 2017,
+      "citations": 52,
+      "scholar_link": "https://doi.org/10.1039/c6cp08199a"
+    },
+    {
       "title": "Synergistic protective effect of a BN-carbon separator for highly stable lithium sulfur batteries",
       "year": 2017,
       "citations": 110,
@@ -592,12 +604,6 @@
       "year": 2017,
       "citations": 55,
       "scholar_link": "https://doi.org/10.1016/j.apcatb.2017.04.020"
-    },
-    {
-      "title": "WO 3 /W:BiVO 4 /BiVO 4 graded photoabsorber electrode for enhanced photoelectrocatalytic solar light driven water oxidation",
-      "year": 2017,
-      "citations": 52,
-      "scholar_link": "https://doi.org/10.1039/c6cp08199a"
     },
     {
       "title": "Toward Functional 3D Architectured Platform: Advanced Approach to Anchor Functional Metal Oxide onto 3D Printed Scaffold",
