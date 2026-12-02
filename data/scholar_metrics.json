@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T08:22:48Z",
+  "updated_at": "2026-12-02T15:00:26Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2803,
-  "citations_recent5y": 1769,
+  "citations_total": 2805,
+  "citations_recent5y": 1771,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 746
+      "count": 748
     }
   ],
   "papers": [
@@ -120,6 +120,12 @@
       "scholar_link": "https://doi.org/10.1021/acsnano.5c22044"
     },
     {
+      "title": "Decoding Multiscale Degradation of Layered Cathodes in All‐Solid‐State Lithium Batteries: An Advanced Diagnostics‐Driven Framework",
+      "year": 2026,
+      "citations": 2,
+      "scholar_link": "https://doi.org/10.1002/aenm.71528"
+    },
+    {
       "title": "Disrupting the crack-delithiation feedback loop in dry-processed high-nickel cathodes through early-stage granule engineering",
       "year": 2026,
       "citations": 1,
@@ -130,12 +136,6 @@
       "year": 2026,
       "citations": 1,
       "scholar_link": "https://doi.org/10.1016/j.jma.2026.102221"
-    },
-    {
-      "title": "Decoding Multiscale Degradation of Layered Cathodes in All‐Solid‐State Lithium Batteries: An Advanced Diagnostics‐Driven Framework",
-      "year": 2026,
-      "citations": 1,
-      "scholar_link": "https://doi.org/10.1002/aenm.71528"
     },
     {
       "title": "Abuse‐Tolerant Separator Enabled by Surface Charge Modulation and Structural Reinforcement for High‐Safety Lithium‐Ion Batteries (Adv. Funct. Mater. 34/2026)",
@@ -176,7 +176,7 @@
     {
       "title": "Beyond the Limits of Lithium Iron Phosphate: Cutting‐Edge Innovations Toward High Performance and Sustainability for Next‐Generation Batteries",
       "year": 2025,
-      "citations": 47,
+      "citations": 48,
       "scholar_link": "https://doi.org/10.1002/idm2.70024"
     },
     {
@@ -588,12 +588,6 @@
       "scholar_link": "https://doi.org/10.1016/j.apsusc.2018.03.167"
     },
     {
-      "title": "WO 3 /W:BiVO 4 /BiVO 4 graded photoabsorber electrode for enhanced photoelectrocatalytic solar light driven water oxidation",
-      "year": 2017,
-      "citations": 52,
-      "scholar_link": "https://doi.org/10.1039/c6cp08199a"
-    },
-    {
       "title": "Synergistic protective effect of a BN-carbon separator for highly stable lithium sulfur batteries",
       "year": 2017,
       "citations": 110,
@@ -604,6 +598,12 @@
       "year": 2017,
       "citations": 55,
       "scholar_link": "https://doi.org/10.1016/j.apcatb.2017.04.020"
+    },
+    {
+      "title": "WO 3 /W:BiVO 4 /BiVO 4 graded photoabsorber electrode for enhanced photoelectrocatalytic solar light driven water oxidation",
+      "year": 2017,
+      "citations": 52,
+      "scholar_link": "https://doi.org/10.1039/c6cp08199a"
     },
     {
       "title": "Toward Functional 3D Architectured Platform: Advanced Approach to Anchor Functional Metal Oxide onto 3D Printed Scaffold",
