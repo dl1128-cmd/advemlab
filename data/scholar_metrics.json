@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03T19:22:39Z",
+  "updated_at": "2026-12-05T00:42:56Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2809,
-  "citations_recent5y": 1775,
+  "citations_total": 2811,
+  "citations_recent5y": 1777,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 752
+      "count": 754
     }
   ],
   "papers": [
@@ -176,7 +176,7 @@
     {
       "title": "Beyond the Limits of Lithium Iron Phosphate: Cutting‐Edge Innovations Toward High Performance and Sustainability for Next‐Generation Batteries",
       "year": 2025,
-      "citations": 49,
+      "citations": 48,
       "scholar_link": "https://doi.org/10.1002/idm2.70024"
     },
     {
@@ -264,16 +264,16 @@
       "scholar_link": "https://doi.org/10.1016/j.apsadv.2025.100819"
     },
     {
+      "title": "Structurally disordered lithiophilic graphene via solid-state exfoliation enables reversible lithium deposition with fast kinetics",
+      "year": 2025,
+      "citations": 4,
+      "scholar_link": "https://doi.org/10.1016/j.nanoen.2025.111444"
+    },
+    {
       "title": "Lithium Nitride-rich Li Protection Layer via Facile Lewis Acid–Base Reaction for Li Metal Batteries",
       "year": 2025,
       "citations": 4,
       "scholar_link": "https://doi.org/10.1021/acs.iecr.5c02132"
-    },
-    {
-      "title": "Structurally disordered lithiophilic graphene via solid-state exfoliation enables reversible lithium deposition with fast kinetics",
-      "year": 2025,
-      "citations": 3,
-      "scholar_link": "https://doi.org/10.1016/j.nanoen.2025.111444"
     },
     {
       "title": "Harvesting blue energy via flow-electrode capacitive mixing (F-CapMix): From fundamental understanding to scalable power generation",
@@ -348,16 +348,16 @@
       "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
     },
     {
+      "title": "Dendrite-suppressed Li deposition enabled by surface-tailored carbon-based current collectors for high-rate and stable Li-metal batteries",
+      "year": 2024,
+      "citations": 22,
+      "scholar_link": "https://doi.org/10.1016/j.carbon.2024.118941"
+    },
+    {
       "title": "Regulating Li electrodeposition by constructing Cu–Sn nanotube thin layer for reliable and robust anode‐free all‐solid‐state batteries",
       "year": 2024,
       "citations": 22,
       "scholar_link": "https://doi.org/10.1002/cey2.610"
-    },
-    {
-      "title": "Dendrite-suppressed Li deposition enabled by surface-tailored carbon-based current collectors for high-rate and stable Li-metal batteries",
-      "year": 2024,
-      "citations": 21,
-      "scholar_link": "https://doi.org/10.1016/j.carbon.2024.118941"
     },
     {
       "title": "Functionalized interfacial cover design toward pure silicon anode for high power density lithium–ion capacitor",
@@ -410,7 +410,7 @@
     {
       "title": "Crystallinity and composition engineering of organic crystal derived 1D carbons for advanced Li-metal based batteries",
       "year": 2024,
-      "citations": 3,
+      "citations": 4,
       "scholar_link": "https://doi.org/10.1016/j.carbon.2024.119870"
     },
     {
