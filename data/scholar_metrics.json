@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T23:53:39Z",
+  "updated_at": "2026-12-06T23:59:05Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2821,
-  "citations_recent5y": 1786,
+  "citations_total": 2822,
+  "citations_recent5y": 1787,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -69,7 +69,7 @@
     },
     {
       "year": 2022,
-      "count": 137
+      "count": 138
     },
     {
       "year": 2023,
@@ -81,11 +81,11 @@
     },
     {
       "year": 2025,
-      "count": 464
+      "count": 463
     },
     {
       "year": 2026,
-      "count": 763
+      "count": 764
     }
   ],
   "papers": [
@@ -212,7 +212,7 @@
     {
       "title": "Ion-flux-boosted polyimide separators via synergistic pore and surface charge engineering for highly stable Li- and Na-metal batteries",
       "year": 2025,
-      "citations": 11,
+      "citations": 12,
       "scholar_link": "https://doi.org/10.1016/j.cej.2025.165508"
     },
     {
@@ -672,16 +672,16 @@
       "scholar_link": "https://doi.org/10.1002/adfm.201570206"
     },
     {
+      "title": "Reduction of Entrance Surface Dose Depending on Shielding Methods for Panoramagraphy",
+      "year": 2015,
+      "citations": 1,
+      "scholar_link": "https://doi.org/10.17946/jrst.2015.38.3.02"
+    },
+    {
       "title": "Changes in the Carbon Price and the Economic Value of Eco-Friendly Facility",
       "year": 2015,
       "citations": 0,
       "scholar_link": "https://doi.org/10.12972/ksmer.2015.52.6.604"
-    },
-    {
-      "title": "Reduction of Entrance Surface Dose Depending on Shielding Methods for Panoramagraphy",
-      "year": 2015,
-      "citations": 0,
-      "scholar_link": "https://doi.org/10.17946/jrst.2015.38.3.02"
     },
     {
       "title": "Three-dimensional Gd-doped TiO 2 fibrous photoelectrodes for efficient visible light-driven photocatalytic performance",
@@ -740,7 +740,7 @@
     {
       "title": "Effects of cerium content on wettability, microstructure and mechanical properties of Sn–Ag–Ce solder alloys",
       "year": 2010,
-      "citations": 45,
+      "citations": 44,
       "scholar_link": "https://doi.org/10.1016/j.jallcom.2010.03.179"
     },
     {
