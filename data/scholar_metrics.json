@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T23:59:05Z",
+  "updated_at": "2026-12-08T06:00:16Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2822,
-  "citations_recent5y": 1787,
+  "citations_total": 2826,
+  "citations_recent5y": 1791,
   "h_index": 29,
   "i10_index": 59,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 764
+      "count": 768
     }
   ],
   "papers": [
@@ -188,7 +188,7 @@
     {
       "title": "Dry electrode technology: A new processing paradigm for enhancing performance and sustainability in lithium-based batteries",
       "year": 2025,
-      "citations": 36,
+      "citations": 37,
       "scholar_link": "https://doi.org/10.1016/j.cej.2025.165044"
     },
     {
@@ -302,7 +302,7 @@
     {
       "title": "Low‐Resistance LiFePO4Thick Film Electrode Processed with Dry Electrode Technology for High‐Energy‐Density Lithium‐Ion Batteries",
       "year": 2024,
-      "citations": 106,
+      "citations": 107,
       "scholar_link": "https://doi.org/10.1002/smsc.202300302"
     },
     {
@@ -314,13 +314,13 @@
     {
       "title": "Interfacial Challenges of Halide‐Based All‐Solid‐State Batteries",
       "year": 2024,
-      "citations": 75,
+      "citations": 76,
       "scholar_link": "https://doi.org/10.1002/aenm.202403986"
     },
     {
       "title": "Mitigating PTFE decomposition in ultra thick dry-processed anodes for high energy density lithium-ion batteries",
       "year": 2024,
-      "citations": 71,
+      "citations": 72,
       "scholar_link": "https://doi.org/10.1016/j.est.2024.112693"
     },
     {
