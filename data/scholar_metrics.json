@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T06:00:16Z",
+  "updated_at": "2026-12-09T03:22:20Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2826,
-  "citations_recent5y": 1791,
+  "citations_total": 2832,
+  "citations_recent5y": 1795,
   "h_index": 29,
-  "i10_index": 59,
+  "i10_index": 60,
   "citations_history": [
     {
       "year": 2007,
@@ -33,7 +33,7 @@
     },
     {
       "year": 2013,
-      "count": 33
+      "count": 35
     },
     {
       "year": 2014,
@@ -53,7 +53,7 @@
     },
     {
       "year": 2018,
-      "count": 162
+      "count": 164
     },
     {
       "year": 2019,
@@ -61,7 +61,7 @@
     },
     {
       "year": 2020,
-      "count": 145
+      "count": 143
     },
     {
       "year": 2021,
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 768
+      "count": 772
     }
   ],
   "papers": [
@@ -110,13 +110,13 @@
     {
       "title": "Tailored phase–valence coupling by aliovalent substitution toward high-rate and stable vanadium oxide cathodes for aqueous zinc-ion batteries",
       "year": 2026,
-      "citations": 9,
+      "citations": 10,
       "scholar_link": "https://doi.org/10.1016/j.cej.2026.174281"
     },
     {
       "title": "Fast and Trap-Minimized Li Transport via Size-Mismatch-Driven Cation-Ordering Control in Li-Excess Disordered Rocksalt Cathodes",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "scholar_link": "https://doi.org/10.1021/acsnano.5c22044"
     },
     {
@@ -130,6 +130,12 @@
       "year": 2026,
       "citations": 2,
       "scholar_link": "https://doi.org/10.1002/aenm.71528"
+    },
+    {
+      "title": "Hierarchical Conducting Bridging Network for Accelerated Charge Transport and Structural Stabilization of Li‐Mn‐Rich Cathodes",
+      "year": 2026,
+      "citations": 1,
+      "scholar_link": "https://doi.org/10.1002/bte2.70135"
     },
     {
       "title": "Magnesium as a cross-domain regulator in aqueous zinc-ion batteries",
@@ -148,12 +154,6 @@
       "year": 2026,
       "citations": 0,
       "scholar_link": "https://doi.org/10.1039/d6nr01899h"
-    },
-    {
-      "title": "Hierarchical Conducting Bridging Network for Accelerated Charge Transport and Structural Stabilization of Li‐Mn‐Rich Cathodes",
-      "year": 2026,
-      "citations": 0,
-      "scholar_link": "https://doi.org/10.1002/bte2.70135"
     },
     {
       "title": "Adsorption-regulated interfacial activator for Li-plating-tolerant high-energy-density silicon/graphite anodes",
@@ -222,6 +222,12 @@
       "scholar_link": "https://doi.org/10.1155/er/1198001"
     },
     {
+      "title": "Two Steps Li Ion Storage Mechanism in Ruddlesden–Popper Li 2 La 2 Ti 3 O 10",
+      "year": 2025,
+      "citations": 8,
+      "scholar_link": "https://doi.org/10.1002/advs.202410543"
+    },
+    {
       "title": "Elucidating mechanism of Se-induced lattice oxygen activation and structural stability in perovskite oxide for oxygen evolution catalysis",
       "year": 2025,
       "citations": 8,
@@ -232,12 +238,6 @@
       "year": 2025,
       "citations": 8,
       "scholar_link": "https://doi.org/10.1038/s41528-025-00474-9"
-    },
-    {
-      "title": "Two Steps Li Ion Storage Mechanism in Ruddlesden–Popper Li 2 La 2 Ti 3 O 10",
-      "year": 2025,
-      "citations": 7,
-      "scholar_link": "https://doi.org/10.1002/advs.202410543"
     },
     {
       "title": "Synergistic enhancement of microstructural homogeneity and mechanical strength in SiOx@C anodes via a graphene nanoribbon-based conductive agent",
@@ -758,13 +758,13 @@
     {
       "title": "Thermo-compression bonding of electrodes between FPCB and RPCB",
       "year": 2010,
-      "citations": 3,
+      "citations": 4,
       "scholar_link": "https://doi.org/10.1109/eptc.2010.5702741"
     },
     {
       "title": "Thermo-compression Bonding of Electrodes between RPCB and FPCB using Sn-Pb Solder",
       "year": 2010,
-      "citations": 0,
+      "citations": 1,
       "scholar_link": ""
     },
     {
