@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T03:22:20Z",
+  "updated_at": "2026-12-10T07:24:23Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2832,
-  "citations_recent5y": 1795,
+  "citations_total": 2837,
+  "citations_recent5y": 1800,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 772
+      "count": 777
     }
   ],
   "papers": [
@@ -110,7 +110,7 @@
     {
       "title": "Tailored phase–valence coupling by aliovalent substitution toward high-rate and stable vanadium oxide cathodes for aqueous zinc-ion batteries",
       "year": 2026,
-      "citations": 10,
+      "citations": 11,
       "scholar_link": "https://doi.org/10.1016/j.cej.2026.174281"
     },
     {
@@ -176,7 +176,7 @@
     {
       "title": "Beyond the Limits of Lithium Iron Phosphate: Cutting‐Edge Innovations Toward High Performance and Sustainability for Next‐Generation Batteries",
       "year": 2025,
-      "citations": 48,
+      "citations": 49,
       "scholar_link": "https://doi.org/10.1002/idm2.70024"
     },
     {
@@ -308,7 +308,7 @@
     {
       "title": "10 mAh cm −2 Cathode by Roll‐to‐Roll Process for Low Cost and High Energy Density Li‐Ion Batteries",
       "year": 2024,
-      "citations": 104,
+      "citations": 105,
       "scholar_link": "https://doi.org/10.1002/aenm.202303455"
     },
     {
@@ -338,7 +338,7 @@
     {
       "title": "Recent Advances in Anode-free Solid-state Batteries: A Review",
       "year": 2024,
-      "citations": 27,
+      "citations": 28,
       "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
     },
     {
@@ -476,7 +476,7 @@
     {
       "title": "Homogeneous Li deposition guided by ultra-thin lithiophilic layer for highly stable anode-free batteries",
       "year": 2023,
-      "citations": 29,
+      "citations": 30,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102899"
     },
     {
