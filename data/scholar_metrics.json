@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T07:24:23Z",
+  "updated_at": "2026-12-11T08:58:09Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2837,
-  "citations_recent5y": 1800,
+  "citations_total": 2847,
+  "citations_recent5y": 1808,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -61,11 +61,11 @@
     },
     {
       "year": 2020,
-      "count": 143
+      "count": 144
     },
     {
       "year": 2021,
-      "count": 137
+      "count": 138
     },
     {
       "year": 2022,
@@ -85,26 +85,26 @@
     },
     {
       "year": 2026,
-      "count": 777
+      "count": 785
     }
   ],
   "papers": [
     {
       "title": "Interfacially Reinforced Crosslinked Binder with Structural Integrity for Stable Micro‐Sized Silicon Anodes in All‐solid‐state Batteries",
       "year": 2026,
-      "citations": 20,
+      "citations": 22,
       "scholar_link": "https://doi.org/10.1002/advs.202600022"
     },
     {
       "title": "Integrated one-step dry process enabling prelithiated thick electrodes without primer coating for high energy density and initial coulombic efficiency",
       "year": 2026,
-      "citations": 16,
+      "citations": 18,
       "scholar_link": "https://doi.org/10.1039/d5ee05739f"
     },
     {
       "title": "A uniform lithium ion flux and robust interphase enabled by an anion anchoring additive for high energy density Si-based anodes",
       "year": 2026,
-      "citations": 16,
+      "citations": 17,
       "scholar_link": "https://doi.org/10.1039/d6ta01386d"
     },
     {
@@ -206,7 +206,7 @@
     {
       "title": "Tailored electrolyte additive design for suppressing irreversibility in dry-processed anodes and enhancing electrochemical stability in full-cells",
       "year": 2025,
-      "citations": 15,
+      "citations": 16,
       "scholar_link": "https://doi.org/10.1039/d5eb00100e"
     },
     {
@@ -320,13 +320,13 @@
     {
       "title": "Mitigating PTFE decomposition in ultra thick dry-processed anodes for high energy density lithium-ion batteries",
       "year": 2024,
-      "citations": 72,
+      "citations": 74,
       "scholar_link": "https://doi.org/10.1016/j.est.2024.112693"
     },
     {
       "title": "Anode interface-stabilizing dry process employing a binary binder system for ultra-thick and durable battery electrode fabrication",
       "year": 2024,
-      "citations": 46,
+      "citations": 47,
       "scholar_link": "https://doi.org/10.1016/j.cej.2024.158271"
     },
     {
@@ -560,7 +560,7 @@
     {
       "title": "A roadmap of battery separator development: Past and future",
       "year": 2021,
-      "citations": 112,
+      "citations": 111,
       "scholar_link": "https://doi.org/10.1016/j.coelec.2021.100858"
     },
     {
@@ -620,7 +620,7 @@
     {
       "title": "Synergistic Ultrathin Functional Polymer-Coated Carbon Nanotube Interlayer for High Performance Lithium–Sulfur Batteries",
       "year": 2016,
-      "citations": 112,
+      "citations": 113,
       "scholar_link": "https://doi.org/10.1021/acsami.6b06190"
     },
     {
@@ -710,7 +710,7 @@
     {
       "title": "ΔΣ digital‐RF transmitter with reduced LO leakage using segmented butterfly shufflers",
       "year": 2013,
-      "citations": 3,
+      "citations": 4,
       "scholar_link": "https://doi.org/10.1049/el.2012.3749"
     },
     {
