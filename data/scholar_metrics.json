@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T08:58:09Z",
+  "updated_at": "2026-12-12T09:13:12Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2847,
-  "citations_recent5y": 1808,
+  "citations_total": 2848,
+  "citations_recent5y": 1810,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -65,7 +65,7 @@
     },
     {
       "year": 2021,
-      "count": 138
+      "count": 137
     },
     {
       "year": 2022,
@@ -77,22 +77,22 @@
     },
     {
       "year": 2024,
-      "count": 269
+      "count": 268
     },
     {
       "year": 2025,
-      "count": 463
+      "count": 462
     },
     {
       "year": 2026,
-      "count": 785
+      "count": 789
     }
   ],
   "papers": [
     {
       "title": "Interfacially Reinforced Crosslinked Binder with Structural Integrity for Stable Micro‐Sized Silicon Anodes in All‐solid‐state Batteries",
       "year": 2026,
-      "citations": 22,
+      "citations": 23,
       "scholar_link": "https://doi.org/10.1002/advs.202600022"
     },
     {
@@ -104,7 +104,7 @@
     {
       "title": "A uniform lithium ion flux and robust interphase enabled by an anion anchoring additive for high energy density Si-based anodes",
       "year": 2026,
-      "citations": 17,
+      "citations": 18,
       "scholar_link": "https://doi.org/10.1039/d6ta01386d"
     },
     {
@@ -174,15 +174,21 @@
       "scholar_link": "https://doi.org/10.1002/cnl2.70222"
     },
     {
+      "title": "W–P Oxoanion‐Coupled Amorphous Interphase Suppresses Chemo‐Mechanical Degradation in Ni‐Rich Cathodes",
+      "year": 2026,
+      "citations": 0,
+      "scholar_link": "https://doi.org/10.1002/adfm.80177"
+    },
+    {
       "title": "Beyond the Limits of Lithium Iron Phosphate: Cutting‐Edge Innovations Toward High Performance and Sustainability for Next‐Generation Batteries",
       "year": 2025,
-      "citations": 49,
+      "citations": 48,
       "scholar_link": "https://doi.org/10.1002/idm2.70024"
     },
     {
       "title": "Inorganic Solid‐State Electrolytes for Solid‐State Sodium Batteries: Electrolyte Design and Interfacial Challenges",
       "year": 2025,
-      "citations": 41,
+      "citations": 43,
       "scholar_link": "https://doi.org/10.1002/celc.202400612"
     },
     {
@@ -216,12 +222,6 @@
       "scholar_link": "https://doi.org/10.1016/j.cej.2025.165508"
     },
     {
-      "title": "Mechanochemically Boosting Additive for Robust Si/C Anodes in High‐Energy‐Density Li‐Ion Batteries",
-      "year": 2025,
-      "citations": 9,
-      "scholar_link": "https://doi.org/10.1155/er/1198001"
-    },
-    {
       "title": "Two Steps Li Ion Storage Mechanism in Ruddlesden–Popper Li 2 La 2 Ti 3 O 10",
       "year": 2025,
       "citations": 8,
@@ -238,6 +238,12 @@
       "year": 2025,
       "citations": 8,
       "scholar_link": "https://doi.org/10.1038/s41528-025-00474-9"
+    },
+    {
+      "title": "Mechanochemically Boosting Additive for Robust Si/C Anodes in High‐Energy‐Density Li‐Ion Batteries",
+      "year": 2025,
+      "citations": 7,
+      "scholar_link": "https://doi.org/10.1155/er/1198001"
     },
     {
       "title": "Synergistic enhancement of microstructural homogeneity and mechanical strength in SiOx@C anodes via a graphene nanoribbon-based conductive agent",
@@ -314,7 +320,7 @@
     {
       "title": "Interfacial Challenges of Halide‐Based All‐Solid‐State Batteries",
       "year": 2024,
-      "citations": 76,
+      "citations": 77,
       "scholar_link": "https://doi.org/10.1002/aenm.202403986"
     },
     {
@@ -338,7 +344,7 @@
     {
       "title": "Recent Advances in Anode-free Solid-state Batteries: A Review",
       "year": 2024,
-      "citations": 28,
+      "citations": 29,
       "scholar_link": "https://doi.org/10.33961/jecst.2024.00759"
     },
     {
@@ -518,7 +524,7 @@
     {
       "title": "A new approach to stabilize the electrochemical performance of Li metal batteries through the structure alteration of CNT scaffolds",
       "year": 2022,
-      "citations": 33,
+      "citations": 31,
       "scholar_link": "https://doi.org/10.1016/j.carbon.2022.11.101"
     },
     {
@@ -542,7 +548,7 @@
     {
       "title": "Size Effect of a Piezoelectric Material as a Separator Coating Layer for Suppressing Dendritic Li Growth in Li Metal Batteries",
       "year": 2022,
-      "citations": 13,
+      "citations": 12,
       "scholar_link": "https://doi.org/10.3390/nano13010090"
     },
     {
@@ -560,7 +566,7 @@
     {
       "title": "A roadmap of battery separator development: Past and future",
       "year": 2021,
-      "citations": 111,
+      "citations": 112,
       "scholar_link": "https://doi.org/10.1016/j.coelec.2021.100858"
     },
     {
@@ -590,7 +596,7 @@
     {
       "title": "Synergistic protective effect of a BN-carbon separator for highly stable lithium sulfur batteries",
       "year": 2017,
-      "citations": 110,
+      "citations": 108,
       "scholar_link": "https://doi.org/10.1038/am.2017.51"
     },
     {
@@ -770,7 +776,7 @@
     {
       "title": "Effect of Cr Thickness on Adhesion Strength of Cu/Cr/Polyimide Flexible Copper Clad Laminate Fabricated by Roll-to-Roll Process",
       "year": 2009,
-      "citations": 19,
+      "citations": 20,
       "scholar_link": "https://doi.org/10.2320/matertrans.m2009276"
     },
     {
