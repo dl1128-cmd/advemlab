@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T09:13:12Z",
+  "updated_at": "2026-12-13T07:21:52Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2848,
+  "citations_total": 2849,
   "citations_recent5y": 1810,
   "h_index": 29,
   "i10_index": 60,
@@ -45,7 +45,7 @@
     },
     {
       "year": 2016,
-      "count": 103
+      "count": 104
     },
     {
       "year": 2017,
@@ -73,7 +73,7 @@
     },
     {
       "year": 2023,
-      "count": 153
+      "count": 154
     },
     {
       "year": 2024,
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 789
+      "count": 788
     }
   ],
   "papers": [
@@ -644,7 +644,7 @@
     {
       "title": "Miniaturized Flexible Electronic Systems with Wireless Power and Near‐Field Communication Capabilities",
       "year": 2015,
-      "citations": 207,
+      "citations": 208,
       "scholar_link": "https://doi.org/10.1002/adfm.201501590"
     },
     {
@@ -656,7 +656,7 @@
     {
       "title": "Encapsulation of S/SWNT with PANI Web for Enhanced Rate and Cycle Performance in Lithium Sulfur Batteries",
       "year": 2015,
-      "citations": 55,
+      "citations": 56,
       "scholar_link": "https://doi.org/10.1038/srep08946"
     },
     {
