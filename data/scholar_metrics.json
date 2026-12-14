@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T07:21:52Z",
+  "updated_at": "2026-12-14T07:26:05Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2849,
-  "citations_recent5y": 1810,
+  "citations_total": 2852,
+  "citations_recent5y": 1812,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -61,7 +61,7 @@
     },
     {
       "year": 2020,
-      "count": 144
+      "count": 145
     },
     {
       "year": 2021,
@@ -69,7 +69,7 @@
     },
     {
       "year": 2022,
-      "count": 138
+      "count": 139
     },
     {
       "year": 2023,
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 788
+      "count": 789
     }
   ],
   "papers": [
@@ -602,7 +602,7 @@
     {
       "title": "Synergetic control of band gap and structural transformation for optimizing TiO2 photocatalysts",
       "year": 2017,
-      "citations": 55,
+      "citations": 56,
       "scholar_link": "https://doi.org/10.1016/j.apcatb.2017.04.020"
     },
     {
@@ -644,7 +644,7 @@
     {
       "title": "Miniaturized Flexible Electronic Systems with Wireless Power and Near‐Field Communication Capabilities",
       "year": 2015,
-      "citations": 208,
+      "citations": 209,
       "scholar_link": "https://doi.org/10.1002/adfm.201501590"
     },
     {
@@ -794,7 +794,7 @@
     {
       "title": "Fast and sensitive trace analysis of malachite green using a surface-enhanced Raman microfluidic sensor",
       "year": 2007,
-      "citations": 172,
+      "citations": 173,
       "scholar_link": "https://doi.org/10.1016/j.aca.2007.03.049"
     },
     {
