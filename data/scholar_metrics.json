@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T07:26:05Z",
+  "updated_at": "2026-12-15T13:44:36Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2852,
-  "citations_recent5y": 1812,
+  "citations_total": 2851,
+  "citations_recent5y": 1811,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 789
+      "count": 788
     }
   ],
   "papers": [
@@ -482,7 +482,7 @@
     {
       "title": "Homogeneous Li deposition guided by ultra-thin lithiophilic layer for highly stable anode-free batteries",
       "year": 2023,
-      "citations": 30,
+      "citations": 29,
       "scholar_link": "https://doi.org/10.1016/j.ensm.2023.102899"
     },
     {
