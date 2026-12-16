@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T08:24:04Z",
+  "updated_at": "2026-12-16T23:49:45Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2851,
-  "citations_recent5y": 1811,
+  "citations_total": 2857,
+  "citations_recent5y": 1817,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 788
+      "count": 794
     }
   ],
   "papers": [
