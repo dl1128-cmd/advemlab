@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:44:36Z",
+  "updated_at": "2026-12-16T08:24:04Z",
   "user_id": "",
   "openalex_id": "A5044939082",
   "citations_total": 2851,
@@ -89,6 +89,12 @@
     }
   ],
   "papers": [
+    {
+      "title": "Suppression of interparticle rearrangement in micro-silicon anodes through a Li + -conducting protective layer for sulfide all-solid-state batteries",
+      "year": 2027,
+      "citations": 0,
+      "scholar_link": "https://doi.org/10.1039/d6nr03731c"
+    },
     {
       "title": "Interfacially Reinforced Crosslinked Binder with Structural Integrity for Stable Micro‐Sized Silicon Anodes in All‐solid‐state Batteries",
       "year": 2026,
@@ -194,7 +200,7 @@
     {
       "title": "Dry electrode technology: A new processing paradigm for enhancing performance and sustainability in lithium-based batteries",
       "year": 2025,
-      "citations": 37,
+      "citations": 38,
       "scholar_link": "https://doi.org/10.1016/j.cej.2025.165044"
     },
     {
@@ -212,7 +218,7 @@
     {
       "title": "Tailored electrolyte additive design for suppressing irreversibility in dry-processed anodes and enhancing electrochemical stability in full-cells",
       "year": 2025,
-      "citations": 16,
+      "citations": 17,
       "scholar_link": "https://doi.org/10.1039/d5eb00100e"
     },
     {
@@ -308,7 +314,7 @@
     {
       "title": "Low‐Resistance LiFePO4Thick Film Electrode Processed with Dry Electrode Technology for High‐Energy‐Density Lithium‐Ion Batteries",
       "year": 2024,
-      "citations": 107,
+      "citations": 108,
       "scholar_link": "https://doi.org/10.1002/smsc.202300302"
     },
     {
@@ -326,13 +332,13 @@
     {
       "title": "Mitigating PTFE decomposition in ultra thick dry-processed anodes for high energy density lithium-ion batteries",
       "year": 2024,
-      "citations": 74,
+      "citations": 76,
       "scholar_link": "https://doi.org/10.1016/j.est.2024.112693"
     },
     {
       "title": "Anode interface-stabilizing dry process employing a binary binder system for ultra-thick and durable battery electrode fabrication",
       "year": 2024,
-      "citations": 47,
+      "citations": 48,
       "scholar_link": "https://doi.org/10.1016/j.cej.2024.158271"
     },
     {
