@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T23:49:45Z",
+  "updated_at": "2026-12-17T21:52:33Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2857,
-  "citations_recent5y": 1817,
+  "citations_total": 2859,
+  "citations_recent5y": 1819,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 794
+      "count": 796
     }
   ],
   "papers": [
@@ -188,7 +188,7 @@
     {
       "title": "Beyond the Limits of Lithium Iron Phosphate: Cutting‐Edge Innovations Toward High Performance and Sustainability for Next‐Generation Batteries",
       "year": 2025,
-      "citations": 48,
+      "citations": 49,
       "scholar_link": "https://doi.org/10.1002/idm2.70024"
     },
     {
@@ -590,7 +590,7 @@
     {
       "title": "Parallelized Reaction Pathway and Stronger Internal Band Bending by Partial Oxidation of Metal Sulfide–Graphene Composites: Important Factors of Synergistic Oxygen Evolution Reaction Enhancement",
       "year": 2018,
-      "citations": 151,
+      "citations": 152,
       "scholar_link": "https://doi.org/10.1021/acscatal.8b00017"
     },
     {
