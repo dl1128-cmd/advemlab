@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T21:52:33Z",
+  "updated_at": "2026-12-18T21:40:51Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2859,
-  "citations_recent5y": 1819,
+  "citations_total": 2860,
+  "citations_recent5y": 1820,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -77,7 +77,7 @@
     },
     {
       "year": 2024,
-      "count": 268
+      "count": 269
     },
     {
       "year": 2025,
@@ -596,7 +596,7 @@
     {
       "title": "WO3 nanofibrous backbone scaffolds for enhanced optical absorbance and charge transport in metal oxide (Fe2O3, BiVO4) semiconductor photoanodes towards solar fuel generation",
       "year": 2018,
-      "citations": 22,
+      "citations": 23,
       "scholar_link": "https://doi.org/10.1016/j.apsusc.2018.03.167"
     },
     {
