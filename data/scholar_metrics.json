@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:57:46Z",
+  "updated_at": "2026-12-20T21:12:13Z",
   "user_id": "",
   "openalex_id": "A5044939082",
   "citations_total": 2869,
@@ -33,7 +33,7 @@
     },
     {
       "year": 2013,
-      "count": 35
+      "count": 36
     },
     {
       "year": 2014,
@@ -53,7 +53,7 @@
     },
     {
       "year": 2018,
-      "count": 164
+      "count": 163
     },
     {
       "year": 2019,
