@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T22:39:02Z",
+  "updated_at": "2026-12-24T22:34:10Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2878,
-  "citations_recent5y": 1836,
+  "citations_total": 2879,
+  "citations_recent5y": 1837,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 809
+      "count": 810
     }
   ],
   "papers": [
@@ -482,7 +482,7 @@
     {
       "title": "Silicon-stabilized lithium metal powder (SLMP) composite anodes for fast charging by in-situ prelithiation",
       "year": 2023,
-      "citations": 42,
+      "citations": 43,
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2023.233326"
     },
     {
