@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T22:34:10Z",
+  "updated_at": "2026-12-25T22:32:59Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2879,
-  "citations_recent5y": 1837,
+  "citations_total": 2884,
+  "citations_recent5y": 1842,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 810
+      "count": 815
     }
   ],
   "papers": [
@@ -252,6 +252,12 @@
       "scholar_link": "https://doi.org/10.1155/er/1198001"
     },
     {
+      "title": "Anode SHIELD: A Surface Hybrid Interlayer for High‐Capacity Anodes Toward Safe and Stable Lithium‐Ion Batteries",
+      "year": 2025,
+      "citations": 7,
+      "scholar_link": "https://doi.org/10.1002/adfm.202513744"
+    },
+    {
       "title": "Synergistic enhancement of microstructural homogeneity and mechanical strength in SiOx@C anodes via a graphene nanoribbon-based conductive agent",
       "year": 2025,
       "citations": 6,
@@ -262,12 +268,6 @@
       "year": 2025,
       "citations": 6,
       "scholar_link": "https://doi.org/10.1002/sstr.70016"
-    },
-    {
-      "title": "Anode SHIELD: A Surface Hybrid Interlayer for High‐Capacity Anodes Toward Safe and Stable Lithium‐Ion Batteries",
-      "year": 2025,
-      "citations": 6,
-      "scholar_link": "https://doi.org/10.1002/adfm.202513744"
     },
     {
       "title": "Review on atomistic and quantum mechanical simulation approaches in chemical mechanical planarization",
@@ -344,7 +344,7 @@
     {
       "title": "Synergistically enhanced LiF–rich protective layer for highly stable silicon anodes",
       "year": 2024,
-      "citations": 34,
+      "citations": 35,
       "scholar_link": "https://doi.org/10.1016/j.apsusc.2024.160023"
     },
     {
@@ -356,7 +356,7 @@
     {
       "title": "A Novel Structured Si‐Based Composite with 2D Structured Graphite for High‐Performance Lithium‐Ion Batteries",
       "year": 2024,
-      "citations": 27,
+      "citations": 28,
       "scholar_link": "https://doi.org/10.1002/smll.202405005"
     },
     {
@@ -482,7 +482,7 @@
     {
       "title": "Silicon-stabilized lithium metal powder (SLMP) composite anodes for fast charging by in-situ prelithiation",
       "year": 2023,
-      "citations": 43,
+      "citations": 44,
       "scholar_link": "https://doi.org/10.1016/j.jpowsour.2023.233326"
     },
     {
@@ -578,7 +578,7 @@
     {
       "title": "A Strategic Approach to Use Upcycled Si Nanomaterials for Stable Operation of Lithium-Ion Batteries",
       "year": 2021,
-      "citations": 7,
+      "citations": 8,
       "scholar_link": "https://doi.org/10.3390/nano11123248"
     },
     {
