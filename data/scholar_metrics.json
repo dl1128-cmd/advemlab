@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T22:32:59Z",
+  "updated_at": "2026-12-26T21:29:20Z",
   "user_id": "",
   "openalex_id": "A5044939082",
-  "citations_total": 2884,
-  "citations_recent5y": 1842,
+  "citations_total": 2890,
+  "citations_recent5y": 1848,
   "h_index": 29,
   "i10_index": 60,
   "citations_history": [
@@ -73,7 +73,7 @@
     },
     {
       "year": 2023,
-      "count": 154
+      "count": 155
     },
     {
       "year": 2024,
@@ -85,7 +85,7 @@
     },
     {
       "year": 2026,
-      "count": 815
+      "count": 820
     }
   ],
   "papers": [
@@ -200,7 +200,7 @@
     {
       "title": "Dry electrode technology: A new processing paradigm for enhancing performance and sustainability in lithium-based batteries",
       "year": 2025,
-      "citations": 38,
+      "citations": 39,
       "scholar_link": "https://doi.org/10.1016/j.cej.2025.165044"
     },
     {
@@ -210,16 +210,16 @@
       "scholar_link": "https://doi.org/10.1002/sstr.202500093"
     },
     {
+      "title": "Tailored electrolyte additive design for suppressing irreversibility in dry-processed anodes and enhancing electrochemical stability in full-cells",
+      "year": 2025,
+      "citations": 18,
+      "scholar_link": "https://doi.org/10.1039/d5eb00100e"
+    },
+    {
       "title": "Improved Charge Carrier Dynamics by Unconventional Doping Strategy for BiVO 4 Photoanode",
       "year": 2025,
       "citations": 17,
       "scholar_link": "https://doi.org/10.1002/smsc.202500051"
-    },
-    {
-      "title": "Tailored electrolyte additive design for suppressing irreversibility in dry-processed anodes and enhancing electrochemical stability in full-cells",
-      "year": 2025,
-      "citations": 17,
-      "scholar_link": "https://doi.org/10.1039/d5eb00100e"
     },
     {
       "title": "Ion-flux-boosted polyimide separators via synergistic pore and surface charge engineering for highly stable Li- and Na-metal batteries",
@@ -320,13 +320,13 @@
     {
       "title": "10 mAh cm −2 Cathode by Roll‐to‐Roll Process for Low Cost and High Energy Density Li‐Ion Batteries",
       "year": 2024,
-      "citations": 105,
+      "citations": 106,
       "scholar_link": "https://doi.org/10.1002/aenm.202303455"
     },
     {
       "title": "Interfacial Challenges of Halide‐Based All‐Solid‐State Batteries",
       "year": 2024,
-      "citations": 78,
+      "citations": 79,
       "scholar_link": "https://doi.org/10.1002/aenm.202403986"
     },
     {
@@ -566,13 +566,13 @@
     {
       "title": "Coordinated Steering Angle and Yaw Moment Distribution to Increase Vehicle Regenerative Energy in Autonomous Driving",
       "year": 2022,
-      "citations": 5,
+      "citations": 6,
       "scholar_link": "https://doi.org/10.1109/itsc55140.2022.9921910"
     },
     {
       "title": "A roadmap of battery separator development: Past and future",
       "year": 2021,
-      "citations": 113,
+      "citations": 114,
       "scholar_link": "https://doi.org/10.1016/j.coelec.2021.100858"
     },
     {
